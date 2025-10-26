@@ -1,0 +1,151 @@
+body {
+    margin: 0px;
+}
+
+/*HEADER*/
+header {
+    text-align: center;
+    padding: 20px;
+    background-image: url(image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header h1 {
+    font-size: 50px;
+}
+
+/*NAVIGATION BAR*/
+li {
+    display: inline-block;
+    margin: 30px;
+}
+
+nav a:link {
+    font-size: 30px;
+    color: black;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: rgb(163, 185, 255);
+    transform: translateY(-30px);
+    text-decoration: underline;
+}
+
+nav a:active {
+    color: white;    
+}
+
+nav a:visited {
+    text-decoration: dashed;
+    font-weight: bold;
+}
+
+/*MAIN SECTIONS (CONTENT)*/
+main section h2 {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+section {
+    padding: 8% 10%;
+    border-bottom: 2px solid #dce5ff;
+}
+
+/* basically flec-direction center just makes it align vertically instead of horizontally*/
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section img {
+    width: 400px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+section img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+section p {
+    line-height: 1.6;
+}
+
+/*SECTION THEMES*/
+
+/*PARIS*/
+#paris {
+    background: linear-gradient(to right, #fce4ec, #f8bbd0);
+    color: #3c2a2a;
+}
+#paris h2 {
+    color: #d81b60;
+}
+
+/* Highlights only the first paragraph */
+#paris p:first-of-type {
+    font-weight: bold;
+    color: #ad1457;
+}
+
+/*KYOTO*/
+#kyoto {
+    background: linear-gradient(to right, #e8f5e9, #c8e6c9);
+    color: #2e482b;
+}
+#kyoto h2 {
+    color: #388e3c;
+}
+#kyoto p:first-of-type {
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/*BATANES*/
+#batanes {
+    background: linear-gradient(to right, #e3f2fd, #bbdefb);
+    color: #103b68;
+}
+#batanes h2 {
+    color: #1976d2;
+}
+#batanes p:first-of-type {
+    font-weight: bold;
+    color: #0d47a1;
+}
+
+/* PSEUDO-CLASSES */
+
+/* Highlights every even-numbered paragraph in the sections */
+section p:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 6px;
+    border-radius: 6px;
+}
+
+/* Adds a fade effect when a paragraph is not hovered */
+section p:not(:hover) {
+    opacity: 0.85;
+    transition: 0.3s;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #e6eeff;
+    border-top: 2px solid #b8caff;
+    transition: 0.4s;
+}
+
+/* Changes background color when hovered */
+footer:hover {
+    background-color: #c9d6ff;
+    color: #1a1a1a;
+}
